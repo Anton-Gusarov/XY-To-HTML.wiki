@@ -23,8 +23,8 @@ Part 2 is easy
     // Below: collect all the changes of non-Text elements caused by Text elements. It is function getPushdownChanges
     forEach layer
         get layer's element from grid structure
-        find there any elements that extend. It can be either Text or a some picture containing Text
-        append there a special measure element that will show us a height by which the layer's main element (container) was extended
+        find inside the layer all the elements that extend. It can be either Text or a some picture containing Text
+        append inside the layer a special measure element that will show us a height by which the layer's main element (container) was extended
         calculate changes for all elements below every changing element (Text or a container). It is the function calcNewTopPositions
         remove measure element
         calcNewTopPositions doesn't give changes for those elements which are inbound to containers of the current layer. So that we must calculate changes for them too.
