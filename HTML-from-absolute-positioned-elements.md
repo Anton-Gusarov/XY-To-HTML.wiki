@@ -7,8 +7,25 @@ This code is a modified part of the online application for constructing websites
 ## Pseudo code for part 1
     cols = {"1": {minX, minY, maxX...}} // Elements. Format is specific
     layers = getLayers(cols) // Produce groups where some elements are nesting others
-    forEach group // for each group produce a grid structure
+    sort layers with the most nested coming first
+    forEach layer // for each layer we produce a grid structure
         Identify overlapping components and filter them out. Render them later
-        rows = produceRows(group) // Horizontal part of a grid
+        rows = produceRows(layer) // Horizontal part of a grid
         rows = mergeRows(rows) // Separate function for merging rows wherever possible in order to make columns higher
         Here goes some logic to adjust data structure
+    end forEach
+Part 2 is easy
+## Pseudo code for part 3
+cols = {"1": {minX, minY, maxX...}} // Elements. Format is specific
+layers = getLayers(cols) // Produce groups where some elements are nesting others
+sort layers with the most nested coming first
+produce grid structure from Part1
+// Below: collect all the changes of non-Text elements caused by Text elements. It is function getPushdownChanges
+    forEach layer
+        get layer's element from grid structure
+        find there any elements that extend. It can be either Text or a some picture containing Text
+        append there a special measure element that will show us a height by which the layer's element extended
+        calculate changes for all elements below all the changing elements (Texts and containers). Function calcNewTopPositions
+        remove measure element
+        calcNewTopPositions doesn't give changes for elements which are inbound to containers of the current layer. So that we must calculate changes for them too.
+    end forEach
