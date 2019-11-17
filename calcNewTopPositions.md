@@ -11,3 +11,8 @@ We use graph algorithm in this function. We produce a graph with vertices which 
 
     Collecting affected elements by every given @heightChanged with the help of specific functions crawling the grid structure
     Produce a graph
+    forEach @heightChanged
+        Dijkstra from all vertices
+        Take the longest from the current @heightChanged item
+    end forEach
+    return all elements with modified Ys
