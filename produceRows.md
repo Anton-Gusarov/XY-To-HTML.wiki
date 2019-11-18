@@ -4,9 +4,11 @@
  * @param nestedColumnsData map of complex columns where each complex column id contains an array of nested other columns
  * @param allColumnsMap all columns at a time
  * @param columnId tells which id to use for newly created columns. Can be optimized.
- */
-function produceRows(columns, nestedColumnsData, allColumnsMap, columnId = 0) {
+
+function produceRows(columns, nestedColumnsData, allColumnsMap, columnId = 0)
+
 Here goes the pseudo code
+
     produce main area from all @columns
     create complexColumnQeueue with that element
     while (complexColumnQeueue.length)
