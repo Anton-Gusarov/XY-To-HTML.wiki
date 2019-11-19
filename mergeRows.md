@@ -40,7 +40,7 @@ Finally, we can say that the function merges all possible rows and creates new c
             add the next row for checking
             Find the number of overlapping by X elements. Form them into groups
             Keep adding rows until number of groups more than 1
-        ELSE start merging
+        ELSE start merging which is showed below
         create groups from the yielded row set
         sameRowColumns = []
         forEach groups
