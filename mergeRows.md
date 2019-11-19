@@ -33,3 +33,27 @@ Finally, we can say that the function merges all possible rows and creates new c
 
 ### Pseudo code
 
+    rowSet = []
+    forEach row in @rowsOriginal (i)
+        rowSet.push(row)
+        IF next row exists
+            add the next row for checking
+            Find the number of overlapping by X elements. Form them into groups
+            Keep adding rows until number of groups more than 1
+        ELSE start merging
+        create groups from the yielded row set
+        sameRowColumns = []
+        forEach groups
+            create a column for this group
+            update links and include this column to all necessary registers
+            sameRowColumns.push(column)
+            // The below loop is interesting. We produce rows from the given group and then recursively call mergeRows on that row set and compare number of rows before and after. Do this until algorithm stuck and cannot compress further. 
+            while diff is present
+                before = produceRows(group)
+                after = mergeRows(before)
+                diff = before.length - after.length
+            end while
+            Include in the column this new row set
+        end forEach
+        finalRows.push(sameRowColumns)
+    end forEach
