@@ -1,4 +1,5 @@
-/**
+Instead of term elements which means ordinary elements on a page there will be used term columns. Columns can match with elements but also they contain rows in form of nested grids or tables.
+
  * Splits to rows and cols from set of @columns absolutely positioned
  * @param columns array of columns which needs to be split into rows. Assorted columns.
  * @param nestedColumnsData map of complex columns where each complex column id contains an array of nested other columns
