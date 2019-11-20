@@ -1,8 +1,8 @@
-Instead of term elements which means ordinary elements on a page there will be used term columns. Columns can match with elements but also they contain rows in form of nested grids or tables.
+Instead of a word _elements_ which means ordinary elements on a web page there will be used word _columns_. Columns can be the same as elements but apart from that they contain rows in form of nested _grids_ or tables.
 
- * Splits to rows and cols from set of @columns absolutely positioned
+ * Splits into rows and columns from the set of @columns which are absolutely positioned
  * @param columns array of columns which needs to be split into rows. Assorted columns.
- * @param nestedColumnsData map of complex columns where each complex column id contains an array of nested other columns
+ * @param nestedColumnsData The map which elements are complex columns. Complex columns contain an array of other columns which are nested into it. Initially this param has only 1 complex column which is all the elements.
  * @param allColumnsMap all columns at a time
  * @param columnId tells which id to use for newly created columns. Can be optimized.
 
