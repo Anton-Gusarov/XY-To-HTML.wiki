@@ -3,7 +3,7 @@ This code is a modified part of the online application for constructing websites
 
 All the unknown functions are explained via links in the menu to the right ------------>
 
-Seems like this github wiki is not the best way to document the code
+Seems like this github wiki does not provide the best way to document the code
 ## Main parts
 1. Produce a data structure in order to pass it to the second part.
 2. Render given data structure as HTML and get a string output. (React component can be used instead)
