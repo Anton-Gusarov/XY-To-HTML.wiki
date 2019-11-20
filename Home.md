@@ -1,5 +1,5 @@
 ## Introduction
-This code is a modified part of the online application for constructing websites. Considering WIX as this application we can assume that this code corresponding for rendering HTML from a given page which a user managed to create at this application. In other words given an array of absolute positioned elements - buttons, pictures - create HTML output which can be used as a normal HTML page. Important constraint here is that the page must look like a result of hand crafted work without any absolute positioned elements but only normal layout.
+This code is a modified part of the online application for constructing websites. Considering WIX as this application we can say that this code corresponding for rendering HTML from a given page which a user managed to create at this application. In other words given an array of absolute positioned elements - buttons, pictures - create HTML output which can be used as a normal HTML page. Important constraint here is that the page must look like a result of hand crafted work without any absolute positioned elements but only normal layout.
 
 All the unknown functions are explained via links in the menu to the right ------------>
 
