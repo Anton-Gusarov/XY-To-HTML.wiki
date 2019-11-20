@@ -23,7 +23,7 @@ Part 2 is easy
 ## Pseudo code for part 3
     cols = {"1": {minX, minY, maxX...}} // Elements. Format is specific
     layers = getLayers(cols) // Produce groups where some elements are nesting others
-    sort layers with the most nested coming first
+    sort layers with the most nested one coming first
     produce grid structure from Part1
     // Below: collect all the changes of non-Text elements caused by Text elements. It is function getPushdownChanges
     forEach layer
