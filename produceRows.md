@@ -1,4 +1,4 @@
-Instead of a word **_elements_** which means ordinary elements on a web page there will be used word **_columns_**. Columns can be the same as elements but apart from that they contain rows in form of nested **_grids_** or tables.
+Instead of a word **_elements_** which means ordinary elements on a web page there will be used word **_columns_**. Columns can be the same as elements but on other hand they contain rows in form of nested **_grids_** or tables.
 
  * Splits into rows and columns from the set of @columns which are absolutely positioned
  * @param columns array of columns which needs to be split into rows. Assorted columns.
