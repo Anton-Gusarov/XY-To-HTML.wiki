@@ -10,7 +10,7 @@ function produceRows(columns, nestedColumnsData, allColumnsMap, columnId = 0)
 
 Here goes the pseudo code
 
-    produce main area from all @columns
+    produce a major column from all @columns
     create complexColumnQeueue with that element
     while (complexColumnQeueue.length)
         take column (i) from queue;
@@ -18,10 +18,9 @@ Here goes the pseudo code
         make a copy from this column (currentComplexColToCheck). It will be used below to avoid unwanted patterns
         rows = []
         FOR how many columns (j) inside the current one
-            Find all columns which are on a same row with j (sameRowColumns)
-            Find columns which are overlapping by X
-            IF not found then rows.push(sameRowColumns) and continue
-            Find all groups which are overlapping by X
+            Retrieve columns which are on a same row with @currentCol (kept as sameRowColumns)
+             Find vertically mutually projected columns and group them. They will form new columns for further splitting
+            IF not found any groups then add this new row set to the layer's grid and go to the start of loop
             ForEach groups
                 Create a column from the current group
                 IF the group equals currentComplexColToCheck then 
