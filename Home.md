@@ -21,7 +21,16 @@ Before reading pseudo code I remind that every unfamiliar function can be found 
         Here goes some logic to adjust data structure
     end forEach
 Part 2 is easy
+
 ## Pseudo code for part 3
+This feature works as follows:
+1. Produce grid for entire page
+1. Find all the extending elements (Texts) and their paths inside the grid data structure.
+1. Collect the elements affected by these extending elements which are placed below them on the data structure. It means we parse data structure down the path and collect them all together.
+1. Produce directed graph
+1. Apply Dijkstra's algorithm to find out all the maximum changes for Y coordinate for affected elements. See docs for more details.
+1. Calculate new heights starting form the most nested element up to entire page and eventually getting new positions and sizes for all elements. 
+
     cols = { "1": { minX: 0, minY:0, maxX:100, ... }} // Elements. Format is specific
     layers = getLayers(cols) // Produce groups where some elements are nesting others
     sort layers where the most nested layer appears first
@@ -32,6 +41,7 @@ Part 2 is easy
         find inside the layer all the elements that being extended. It can be either Text or a some picture containing Text
         append inside the layer a special measure element that will show us a height by which the layer's main element (container) will extend
         calculate "Y" changes for all elements below every changing element (Text or a container). It is the function calcNewTopPositions. See docs
+        calculate height changes based on yielded Y changes
         remove measure element
         calcNewTopPositions doesn't give changes for those elements which are inbound to containers of the current layer. So that we must calculate "Y" changes for them too.
     end forEach
