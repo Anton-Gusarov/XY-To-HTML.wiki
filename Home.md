@@ -23,7 +23,7 @@ Before reading pseudo code I remind that every unfamiliar function can be found 
 Part 2 is easy
 
 ## Pseudo code for part 3
-This feature works as follows:
+Text elements are increasing. They are called extending elements. In order to preserve page looking good we must adjust all the elements, i.e. the elements which contain Texts (containers) and some buttons below Texts. These elements must be either increased in height (containers) or pushed down. Such elements called affected. The feature works as follows:
 1. Produce grid for entire page
 1. Find all the extending elements (Texts) and their paths inside the grid data structure.
 1. Collect the elements affected by these extending elements which are placed below them on the data structure. It means we parse data structure down the path and collect them all together.
