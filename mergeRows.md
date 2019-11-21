@@ -1,4 +1,4 @@
-Optimizes rows structure when columns must be as higher as possible. That means the algorithm must split rows one by one and merge adjacent if possible. The exact logic what it does: suppose symbol 0 is an element
+Optimises rows structure when columns must be as higher as possible. That means the algorithm must split rows one by one and merge adjacent rows if possible. The exact logic what it does: suppose symbol 0 is an element
 ### Case 1.
 0 0 0
 
@@ -13,15 +13,19 @@ Optimizes rows structure when columns must be as higher as possible. That means 
 3 elements and according to produceRows we have 2 rows. Instead we must have 1 row and 3 columns.
 
 ### Case 3
-0   0
-0 0  
-    0
+0 | 0
+
+0 0 |
+
+| | 0
 
 Here it also must be 1 row and 3 columns
 
-Case 4
+### Case 4
 0 0 0
-000 0
+
+00| 0
+
 0 0 0
 
 Here it is 1 row and 2 columns.
@@ -38,9 +42,9 @@ Finally, we can say that the function merges all possible rows and creates new c
         rowSet.push(row)
         IF next row exists
             add the next row for checking
-            Find the number of overlapping by X elements. Form them into groups
-            Keep adding rows until number of groups more than 1
-        ELSE start merging which is showed below
+            find vertically mutually projected columns and group them. They will form new columns for further splitting.
+            Keep adding rows until number of groups more than 1. Continue loop.
+        End IF
         create groups from the yielded row set
         sameRowColumns = []
         forEach groups
