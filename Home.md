@@ -31,6 +31,8 @@ This feature works as follows:
 1. Apply Dijkstra's algorithm to find out all the maximum changes for Y coordinate for affected elements. See docs for more details.
 1. Calculate new heights starting form the most nested element up to entire page and eventually getting new positions and sizes for all elements. 
 
+Pseudo code
+
     cols = { "1": { minX: 0, minY:0, maxX:100, ... }} // Elements. Format is specific
     layers = getLayers(cols) // Produce groups where some elements are nesting others
     sort layers where the most nested layer appears first
