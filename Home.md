@@ -1,3 +1,5 @@
+[Video](https://youtu.be/QpLER7wC8X4)
+
 ## Introduction
 This code is a modified part of the existing online application for constructing websites. If you recall WIX then we can say that this code corresponds for rendering final HTML from a page with absolute positioned elements how it is out there. In other words given an array of absolute positioned elements - buttons, pictures - create HTML output which can be used as a normal HTML page. Important constraint here is that the page must look like a result of hand crafted work without any absolute positioned elements but only normal layout.
 
